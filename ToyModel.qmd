@@ -1,0 +1,12 @@
+---
+title: "Untitled"
+format: html
+---
+This is meant to be a toy model to import and handle fake data to demonstrate how a county-level EWS for social media posts and public health indicators COULD work, provided proper data access is found 
+
+
+
+```{r}
+library(tidyverse)
+dat = read_csv("data/Suicide_Detection.csv")
+```
